@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body style="background-color: black; color: white; text-align: center">
+    <h1 style="text-decoration: underline; color: red">Number guessing game</h1>
+
+    <p>Try and guess a random nuber between 1 and 100.</p>
+    <h5>You have 10 attempts to guess the right number.</h5>
+
+    <br />
+    <form action="">
+      <h1>Guess a number</h1>
+      <input
+        type="text"
+        id="guessValue"
+        class="guessValue"
+        style="padding: 8px; border-radius: 5px; border: 2px solid black"
+      />
+      <br /><br />
+      <input
+        type="submit"
+        id="submitBtn"
+        class="submitBtn"
+        value="Submit guess"
+        style="
+          background-color: blue;
+          color: white;
+          border-radius: 5px;
+          padding: 10px;
+          border: 2px solid black;
+          cursor: pointer;
+        "
+      />
+    </form>
+
+    <div class="resultPara">
+      <p>Previous Guesses: <span class="guesses"></span></p>
+      <p>Guesses Remaining: <span class="lastResult">10</span></p>
+      <p class="lowOrHigh" style="color: green;"></p>
+    </div>
+  </body>
+  <script src="index.js"></script>
+</html>

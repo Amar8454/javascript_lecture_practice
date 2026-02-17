@@ -1,0 +1,50 @@
+body {
+  text-align: center;
+  margin-top: 50px;
+}
+#addButton {
+  padding: 5px;
+  width: 100px;
+  border: 2px solid green;
+  background-color: green;
+  color: white;
+  border-radius: 5px;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+input {
+  text-decoration: none;
+  outline: none;
+  border: 2px solid black;
+  border-radius: 5px;
+  padding: 5px;
+  font-size: 1.5rem;
+}
+
+.deleteBtn {
+  margin-left: 200px;
+  background-color: red;
+  color: white;
+  border-radius: 6px;
+  padding: 5px;
+  width: 200px;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+ul {
+  margin-top: 20px;
+  list-style: none;
+}
+
+li {
+  margin-top: 15px;
+  background: #f7f7;
+  font-size: 1.5rem;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  text-transform: capitalize;
+}
